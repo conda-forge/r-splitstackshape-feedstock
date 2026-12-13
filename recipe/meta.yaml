@@ -3,7 +3,7 @@
 
 package:
   name: r-splitstackshape
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e5755c8fc413c1de632107046e0830606229c97c3ad1b68f49bb8957a127f3e8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
